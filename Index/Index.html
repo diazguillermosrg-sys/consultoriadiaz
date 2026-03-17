@@ -1,0 +1,1319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Díaz Consultoría e Inspección de Obras | Supervisión y Asesoría Técnica</title>
+    
+    <!-- META TAGS SEO MEJORADOS -->
+    <meta name="description" content="Díaz Consultoría e Inspección de Obras: expertos en supervisión, inspección de calidad, asesoría técnica y gestión de proyectos de construcción civil e industrial en Argentina. Más de 25 años de experiencia garantizando calidad y seguridad.">
+    <meta name="keywords" content="inspección de obras, supervisión de obras, asesoría técnica construcción, control de calidad obras, gestión de proyectos industriales, consultoría construcción Argentina, inspección gasoductos, supervisión obras civiles">
+    <meta name="author" content="Díaz Consultoría e Inspección de Obras">
+    <meta name="robots" content="index, follow">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #0056b3;
+            --secondary: #1a3a6c;
+            --accent: #ff8c00;
+            --light: #f8f9fa;
+            --dark: #212529;
+            --gray: #6c757d;
+            --gradient: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Roboto', sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: var(--dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+        }
+        
+        /* Header */
+        header {
+            background: var(--gradient);
+            color: white;
+            padding: 1.5rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .logo-icon {
+            width: 60px;
+            height: 60px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            backdrop-filter: blur(10px);
+        }
+        
+        .logo-icon i {
+            font-size: 2rem;
+            color: white;
+        }
+        
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .logo-text h1 {
+            font-size: 1.8rem;
+            line-height: 1.2;
+            letter-spacing: -0.5px;
+        }
+        
+        .logo-text span {
+            font-size: 0.9rem;
+            font-weight: 300;
+            opacity: 0.9;
+            letter-spacing: 1px;
+        }
+        
+        nav {
+            display: flex;
+            gap: 2.5rem;
+        }
+        
+        nav a {
+            color: rgba(255, 255, 255, 0.9);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.1rem;
+            position: relative;
+            transition: all 0.3s ease;
+            padding: 0.5rem 0;
+        }
+        
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--accent);
+            transition: width 0.3s ease;
+        }
+        
+        nav a:hover, nav a.active {
+            color: white;
+        }
+        
+        nav a:hover::after, nav a.active::after {
+            width: 100%;
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        /* Hero */
+        .hero {
+            background: linear-gradient(rgba(26, 58, 108, 0.85), rgba(26, 58, 108, 0.95)), 
+                        url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+            color: white;
+            padding: 8rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at top right, rgba(255, 140, 0, 0.2) 0%, transparent 40%);
+        }
+        
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero h2 {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .hero h2 span {
+            color: var(--accent);
+        }
+        
+        .hero p {
+            font-size: 1.4rem;
+            margin-bottom: 2.5rem;
+            opacity: 0.9;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--accent);
+            color: white;
+            padding: 1.1rem 2.8rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(255, 140, 0, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(rgba(255, 255, 255, 0.2), transparent);
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(255, 140, 0, 0.4);
+        }
+        
+        .btn:hover::after {
+            transform: translateY(0);
+        }
+        
+        .btn-outline {
+            background: transparent;
+            border: 2px solid white;
+            margin-left: 1rem;
+        }
+        
+        .btn-outline:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+        
+        /* Secciones */
+        .section {
+            padding: 6rem 2rem;
+        }
+        
+        .section-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 5rem;
+        }
+        
+        .section-title h2 {
+            font-size: 2.8rem;
+            color: var(--secondary);
+            position: relative;
+            display: inline-block;
+            margin-bottom: 1.5rem;
+        }
+        
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background-color: var(--accent);
+        }
+        
+        .section-title p {
+            color: var(--gray);
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 1.2rem;
+            line-height: 1.8;
+        }
+        
+        .about-content {
+            background: white;
+            padding: 3rem;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            line-height: 1.8;
+        }
+        
+        .about-content h3 {
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+        
+        .about-content p {
+            margin-bottom: 1.5rem;
+            color: var(--dark);
+        }
+        
+        .about-content ul {
+            padding-left: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .about-content li {
+            margin-bottom: 0.8rem;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+        
+        .about-content li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            font-weight: bold;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 3rem;
+        }
+        
+        .service-card {
+            background-color: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            transition: all 0.4s ease;
+            position: relative;
+            z-index: 1;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+        
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--gradient);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        .service-icon {
+            background-color: rgba(0, 86, 179, 0.03);
+            height: 180px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        
+        .service-icon i {
+            font-size: 4rem;
+            color: var(--primary);
+            opacity: 0.9;
+            z-index: 1;
+        }
+        
+        .service-icon::after {
+            content: '';
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            background: rgba(0, 86, 179, 0.05);
+            border-radius: 50%;
+            z-index: 0;
+        }
+        
+        .service-content {
+            padding: 2.5rem;
+        }
+        
+        .service-content h3 {
+            font-size: 1.6rem;
+            margin-bottom: 1.2rem;
+            color: var(--secondary);
+        }
+        
+        .service-content p {
+            color: var(--gray);
+            margin-bottom: 1.8rem;
+            line-height: 1.7;
+        }
+        
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5rem;
+        }
+        
+        .project-card {
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            position: relative;
+            background: white;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        .project-content {
+            padding: 2rem;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .project-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.8rem;
+            color: var(--secondary);
+        }
+        
+        .project-content p {
+            color: var(--gray);
+            margin-bottom: 1.5rem;
+            line-height: 1.7;
+        }
+        
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .project-tag {
+            background-color: rgba(0, 86, 179, 0.08);
+            color: var(--primary);
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        
+        /* Contacto */
+        .contact {
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--primary) 100%);
+            color: white;
+            padding: 6rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .contact::before {
+            content: '';
+            position: absolute;
+            top: -100px;
+            right: -100px;
+            width: 300px;
+            height: 300px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 50%;
+        }
+        
+        .contact::after {
+            content: '';
+            position: absolute;
+            bottom: -150px;
+            left: -150px;
+            width: 400px;
+            height: 400px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 50%;
+        }
+        
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 4rem;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .contact-info {
+            padding-right: 2rem;
+        }
+        
+        .contact-info h2 {
+            font-size: 2.8rem;
+            margin-bottom: 1.8rem;
+            line-height: 1.3;
+        }
+        
+        .contact-info p {
+            margin-bottom: 2.5rem;
+            opacity: 0.9;
+            font-size: 1.15rem;
+            line-height: 1.8;
+        }
+        
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 1.8rem;
+            margin-bottom: 2.5rem;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+        }
+        
+        .contact-item i {
+            font-size: 1.6rem;
+            color: var(--accent);
+            min-width: 30px;
+        }
+        
+        .contact-text h4 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .contact-text p {
+            opacity: 0.9;
+            margin-bottom: 0;
+        }
+        
+        .contact-form {
+            background-color: white;
+            padding: 3rem;
+            border-radius: 16px;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+        }
+        
+        .contact-form h3 {
+            font-size: 1.8rem;
+            color: var(--secondary);
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        
+        .form-group {
+            margin-bottom: 1.8rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.6rem;
+            color: var(--dark);
+            font-weight: 500;
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 1rem 1.2rem;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            background: rgba(0, 0, 0, 0.02);
+        }
+        
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(0, 86, 179, 0.1);
+        }
+        
+        textarea.form-control {
+            min-height: 150px;
+            resize: vertical;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #0f172a;
+            color: white;
+            padding: 4rem 2rem 2rem;
+            position: relative;
+        }
+        
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            max-width: 1400px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .footer-col h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1.8rem;
+            position: relative;
+            padding-bottom: 0.8rem;
+        }
+        
+        .footer-col h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background-color: var(--accent);
+        }
+        
+        .footer-col p {
+            margin-bottom: 1.8rem;
+            opacity: 0.8;
+            line-height: 1.8;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 1rem;
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent);
+            transform: translateX(5px);
+        }
+        
+        /* ENLACES LEGALES EN EL FOOTER */
+        .legal-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            justify-content: center;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .legal-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.3s ease;
+        }
+        
+        .legal-links a:hover {
+            color: var(--accent);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            margin-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            opacity: 0.7;
+            font-size: 0.95rem;
+        }
+        
+        /* Responsive */
+        @media (max-width: 1200px) {
+            .about-container {
+                flex-direction: column;
+            }
+            
+            .about-image {
+                margin-top: 3rem;
+            }
+        }
+        
+        @media (max-width: 992px) {
+            nav {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: var(--secondary);
+                flex-direction: column;
+                gap: 0;
+                padding: 1rem 0;
+                box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            }
+            
+            nav.active {
+                display: flex;
+            }
+            
+            nav a {
+                padding: 1rem 2rem;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .header-container {
+                padding: 0 1.5rem;
+            }
+            
+            .contact-header {
+                display: none;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hero {
+                padding: 6rem 1.5rem;
+            }
+            
+            .hero h2 {
+                font-size: 2.8rem;
+            }
+            
+            .hero p {
+                font-size: 1.2rem;
+            }
+            
+            .btn-outline {
+                margin-left: 0;
+                margin-top: 1rem;
+            }
+            
+            .about-stats {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-container {
+                gap: 3rem;
+            }
+            
+            .contact-form {
+                padding: 2rem;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .hero h2 {
+                font-size: 2.3rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2.2rem;
+            }
+            
+            .service-card, .project-card {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-building"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>DÍAZ CONSULTORÍA</h1>
+                    <span>E INSPECCIÓN DE OBRAS</span>
+                </div>
+            </div>
+            
+            <nav id="main-nav">
+                <a href="#inicio" class="active">Inicio</a>
+                <a href="#quienes-somos">Quiénes Somos</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#objetivos">Objetivos</a>
+                <a href="#proyectos">Proyectos</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+            
+            <button class="mobile-menu-btn" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h2>Inspección, Supervisión y Construcción de Obras Civiles e Industriales</h2>
+            <p>Con Excelencia y Profesionalismo</p>
+            <div class="hero-buttons">
+                <a href="#contacto" class="btn">Contactar Ahora</a>
+                <a href="#servicios" class="btn btn-outline">Nuestros Servicios</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiénes Somos -->
+    <section class="section" id="quienes-somos">
+        <div class="section-container">
+            <div class="section-title">
+                <h2>Quiénes Somos</h2>
+                <p>Somos DCI, especializados en servicios de inspección, supervisión y construcción</p>
+            </div>
+            
+            <div class="about-content">
+                <p>Somos DCI, una empresa especializada en Servicios de Inspección, Supervisión y Construcción de Obras Civiles e Industriales, en el ámbito Público como Privadas. Contamos con un equipo de profesionales altamente calificados y con amplia experiencia en sectores como Construcción de Obras, Gas y Petróleo, comprometidos con la calidad, seguridad y cumplimiento de proyectos de cualquier escala.</p>
+                
+                <h3>Nuestra Misión</h3>
+                <p>Garantizar que cada obra, sin importar su tamaño, se ejecute bajo los más altos estándares de calidad, cumpliendo con las normativas vigentes y los plazos establecidos.</p>
+                
+                <h3>Nuestra Inspección y Supervisión</h3>
+                <p>Nuestra Inspección y Supervisión independiente asegura que tu proyecto se complete a tiempo, dentro del presupuesto, y cumpliendo con las normas de calidad pertinentes.</p>
+                
+                <h3>¿Por Qué Elegirnos?</h3>
+                <ul>
+                    <li><strong>Experiencia y Profesionalismo:</strong> Años de experiencia en sectores claves y un equipo multidisciplinario.</li>
+                    <li><strong>Compromiso con la Calidad:</strong> Garantizamos que cada proyecto cumpla con los más altos estándares.</li>
+                    <li><strong>Adaptabilidad:</strong> Soluciones personalizadas para proyectos grandes y pequeños.</li>
+                    <li><strong>Cumplimiento de Plazos:</strong> Nos aseguramos de que los proyectos se ejecuten en tiempo y forma.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section class="section" id="servicios" style="background: #eef5ff;">
+        <div class="section-container">
+            <div class="section-title">
+                <h2>Nuestros Servicios</h2>
+                <p>Soluciones adaptadas a las necesidades de cada proyecto</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hard-hat"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Supervisión de Obras Civiles e Industriales</h3>
+                        <p>Desde edificaciones residenciales y comerciales hasta infraestructuras públicas y plantas industriales. Respetando proyecto ejecutivo, especificaciones técnicas y contrato de obra en el caso que existiesen.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Inspección de Calidad</h3>
+                        <p>Aseguramos que los materiales y procesos cumplan con los estándares requeridos, sin importar el tamaño del proyecto.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Control de cumplimiento de normativas y permisos</h3>
+                        <p>Revisión y gestión de permisos, licencias y normativas legales aplicables a cada proyecto.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Elaboración de informes técnicos y documentación</h3>
+                        <p>Generación de reportes detallados que respaldan el avance, calidad y cumplimiento de la obra.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Asesoría en gestión de proyectos y prevención de riesgos</h3>
+                        <p>Implementación de sistemas de seguridad e higiene para proteger a trabajadores y obras. Gestión de cambios, riesgos y contingencias.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Control Presupuestario y Financiero</h3>
+                        <p>Monitoreo del presupuesto y gastos para asegurar que el proyecto se mantenga dentro de los costos planificados.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Objetivos -->
+    <section class="section" id="objetivos">
+        <div class="section-container">
+            <div class="section-title">
+                <h2>Nuestros Objetivos</h2>
+            </div>
+            
+            <div class="about-content">
+                <p>"Nuestros objetivos son claros: asegurar que cada proyecto, sin importar su tamaño, cumpla con los más altos estándares de calidad, seguridad y normativa. Trabajamos para optimizar recursos, controlar costos y garantizar que cada obra se entregue en tiempo y forma."</p>
+                
+                <div class="services-grid" style="margin-top: 3rem;">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <div class="service-content">
+                            <h3>Calidad Garantizada</h3>
+                            <p>Implementamos estrictos controles de calidad en cada fase del proyecto para garantizar resultados excelentes.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="service-content">
+                            <h3>Cumplimiento de Plazos</h3>
+                            <p>Planificación precisa y gestión eficiente para asegurar la entrega en los tiempos acordados.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-money-bill-wave"></i>
+                        </div>
+                        <div class="service-content">
+                            <h3>Optimización de Recursos</h3>
+                            <p>Control presupuestario riguroso para maximizar la eficiencia y minimizar los costos innecesarios.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section class="section" id="proyectos" style="background: #eef5ff;">
+        <div class="section-container">
+            <div class="section-title">
+                <h2>Proyectos Realizados</h2>
+                <p>Algunos de los proyectos en los que hemos participado</p>
+            </div>
+            
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Proyectos Industriales</h3>
+                        <p>Remodelaciones y ampliaciones de pequeña y mediana escala.</p>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Gasoductos</h3>
+                        <p>Gasoducto El Cerrito Norte a El Puma (Yacimiento El Puma), Gasoducto El Puma a El Cerrito (Yacimiento El Cerrito).</p>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Líneas de Conducción</h3>
+                        <p>Yacimiento Campamento, Cerrito Norte, El Puma, El Cerrito, Campo Indio, Agua Fresca, La Maggie.</p>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Montajes Especializados</h3>
+                        <p>Montaje de Calentadores en lugares varios, Construcción de prefabricado, Construcción y montaje de puentes de producción.</p>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Infraestructura</h3>
+                        <p>Ravamping en baterías, Batería Campo Indio 2, Ampliaciones en EPF El Cerrito, Plateas de Bombas PIAS, Cámaras en Bloques de Hormigon, Tendido de Tritubo, Anclaje para antenas de comunicación.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contact" id="contacto">
+        <div class="section-container">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2>Contáctanos</h2>
+                    <p>"No importa el tamaño de tu proyecto, estamos listos para ser tu aliado en la supervisión e inspección de obras. ¡Contáctanos hoy mismo!"</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div class="contact-text">
+                                <h4>Teléfono</h4>
+                                <p>2966 63-3803/2966508420</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p>inspeccionesdci@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div class="contact-text">
+                                <h4>Dirección</h4>
+                                <p>Juan B Justo 783, Rio Gallegos CP 9400</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-certificate"></i>
+                            <div class="contact-text">
+                                <h4>Nuestro Compromiso</h4>
+                                <p>"Calidad y Seguridad en Cada Etapa de tu Obra"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Envíe su consulta</h3>
+                    <form id="contactForm" action="https://formspree.io/f/mojkeylj" method="POST">
+                        <div class="form-group">
+                            <label for="name">Nombre Completo *</label>
+                            <input type="text" id="name" name="name" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Correo Electrónico *</label>
+                            <input type="email" id="email" name="email" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Teléfono</label>
+                            <input type="tel" id="phone" name="phone" class="form-control">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Servicio de Interés *</label>
+                            <select id="service" name="service" class="form-control" required>
+                                <option value="">Seleccione un servicio</option>
+                                <option value="Supervisión de Obras">Supervisión de Obras</option>
+                                <option value="Inspección de Calidad">Inspección de Calidad</option>
+                                <option value="Gestión de Permisos">Gestión de Permisos</option>
+                                <option value="Otros Servicios">Otros Servicios</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Mensaje *</label>
+                            <textarea id="message" name="message" class="form-control" required></textarea>
+                        </div>
+                        
+                        <!-- CASILLA DE VERIFICACIÓN DE PRIVACIDAD (OBLIGATORIA) -->
+                        <div class="form-group" style="margin-bottom: 1.5rem;">
+                            <div style="display: flex; align-items: flex-start; gap: 10px;">
+                                <input type="checkbox" id="privacidad" name="privacidad" required style="width: 20px; height: 20px; margin-top: 3px;">
+                                <label for="privacidad" style="font-size: 0.95rem; color: var(--dark);">
+                                    He leído y acepto la 
+                                    <a href="/politica-de-privacidad.html" target="_blank" style="color: var(--primary); text-decoration: underline; font-weight: 500;">
+                                        Política de Privacidad
+                                    </a>
+                                </label>
+                            </div>
+                            <small style="color: var(--gray); display: block; margin-top: 5px;">
+                                Tus datos serán tratados de forma confidencial y solo para responder tu consulta.
+                            </small>
+                        </div>
+                        
+                        <button type="submit" class="btn">Enviar Consulta</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <div class="logo" style="margin-bottom: 1rem;">
+                    <div class="logo-icon" style="width: 50px; height: 50px;">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1 style="font-size: 1.3rem;">DÍAZ CONSULTORÍA</h1>
+                        <span style="font-size: 0.8rem;">E INSPECCIÓN DE OBRAS</span>
+                    </div>
+                </div>
+                <p>Expertos en soluciones técnicas para la construcción con más de 25 años de experiencia garantizando calidad y excelencia en cada proyecto.</p>
+                <!-- REDES SOCIALES ELIMINADAS -->
+            </div>
+            
+            <div class="footer-col">
+                <h3>Servicios</h3>
+                <ul class="footer-links">
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Supervisión de Obras</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Inspección de Calidad</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Gestión de Permisos</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Elaboración de Informes</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Asesoría en Gestión</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Enlaces Rápidos</h3>
+                <ul class="footer-links">
+                    <li><a href="#inicio"><i class="fas fa-chevron-right"></i> Inicio</a></li>
+                    <li><a href="#quienes-somos"><i class="fas fa-chevron-right"></i> Quiénes Somos</a></li>
+                    <li><a href="#servicios"><i class="fas fa-chevron-right"></i> Servicios</a></li>
+                    <li><a href="#proyectos"><i class="fas fa-chevron-right"></i> Proyectos</a></li>
+                    <li><a href="#contacto"><i class="fas fa-chevron-right"></i> Contacto</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Contacto</h3>
+                <ul class="footer-links">
+                    <li><a href="#"><i class="fas fa-map-marker-alt"></i> Juan B Justo 783, Rio Gallegos</a></li>
+                    <li><a href="tel:2966633803"><i class="fas fa-phone"></i> 2966 63-3803 / 2966508420</a></li>
+                    <li><a href="mailto:inspeccionesdci@gmail.com"><i class="fas fa-envelope"></i> inspeccionesdci@gmail.com</a></li>
+                    <li><a href="#"><i class="fas fa-clock"></i> Lunes - Viernes: 8:00 - 18:00</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- ENLACES LEGALES EN EL FOOTER -->
+        <div class="legal-links">
+            <a href="/politica-de-privacidad.html" target="_blank">Política de Privacidad</a>
+            <a href="/aviso-legal.html" target="_blank">Aviso Legal</a>
+            <a href="/terminos-y-condiciones.html" target="_blank">Términos y Condiciones</a>
+            <a href="/politica-de-cookies.html" target="_blank">Política de Cookies</a>
+        </div>
+        
+        <div class="copyright">
+            &copy; 2025 Díaz Consultoría e Inspección de Obras. Todos los derechos reservados. | "Calidad y Seguridad en Cada Etapa de tu Obra"
+        </div>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
+    <a href="https://api.whatsapp.com/send?phone=5492966633803&text=Hola%20Díaz%20Consultoría,%20quiero%20información%20sobre%20sus%20servicios" class="float" target="_blank">
+        <i class="fa fa-whatsapp my-float"></i>
+    </a>
+
+    <style>
+        .float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 3px #999;
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .float:hover {
+            background-color: #20b859;
+            transform: scale(1.1);
+        }
+        
+        .my-float {
+            margin: 0;
+            line-height: 60px;
+        }
+    </style>
+
+    <script>
+        // Navegación móvil
+        const mobileMenuBtn = document.getElementById('mobile-menu');
+        const mainNav = document.getElementById('main-nav');
+        
+        if (mobileMenuBtn && mainNav) {
+            mobileMenuBtn.addEventListener('click', function() {
+                mainNav.classList.toggle('active');
+                const icon = this.querySelector('i');
+                if (icon) {
+                    if (icon.classList.contains('fa-bars')) {
+                        icon.classList.remove('fa-bars');
+                        icon.classList.add('fa-times');
+                    } else {
+                        icon.classList.remove('fa-times');
+                        icon.classList.add('fa-bars');
+                    }
+                }
+            });
+            
+            // Cerrar menú al hacer clic en enlace
+            const navLinks = document.querySelectorAll('nav a');
+            navLinks.forEach(link => {
+                link.addEventListener('click', function() {
+                    mainNav.classList.remove('active');
+                    const icon = mobileMenuBtn.querySelector('i');
+                    if (icon) {
+                        icon.classList.remove('fa-times');
+                        icon.classList.add('fa-bars');
+                    }
+                });
+            });
+        }
+        
+        // Scroll suave
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Formulario de contacto (sin preventDefault para que Formspree funcione)
+        const contactForm = document.getElementById('contactForm');
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                const btn = this.querySelector('button[type="submit"]');
+                if (btn) {
+                    btn.textContent = 'Enviando...';
+                    btn.disabled = true;
+                    
+                    // Restaurar después de 5 segundos (por si hay error)
+                    setTimeout(() => {
+                        btn.textContent = 'Enviar Consulta';
+                        btn.disabled = false;
+                    }, 5000);
+                }
+                // El formulario se envía normalmente a Formspree
+            });
+        }
+        
+        // Efecto de scroll en header
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (header) {
+                if (window.scrollY > 100) {
+                    header.style.boxShadow = '0 4px 20px rgba(0,0,0,0.1)';
+                    header.style.padding = '1rem 0';
+                } else {
+                    header.style.boxShadow = '0 4px 12px rgba(0,0,0,0.15)';
+                    header.style.padding = '1.5rem 0';
+                }
+            }
+        });
+        
+        // Activar enlace activo al desplazar
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('nav a');
+            
+            if (sections.length && navLinks.length) {
+                let current = '';
+                
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    
+                    if (pageYOffset >= (sectionTop - 150)) {
+                        current = section.getAttribute('id');
+                    }
+                });
+                
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href').substring(1) === current) {
+                        link.classList.add('active');
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
